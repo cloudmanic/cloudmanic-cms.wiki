@@ -8,9 +8,9 @@ Best to describe the problem CloudCms is trying to solve with an example. At [Cl
 
 ### CloudCms has been made with the following goals in mind.
 
-* A add on to your custom PHP web application. You install CloudCms via [composer](http://getcomposer.org).
+* An add-on to your custom PHP web application. You install CloudCms via [composer](http://getcomposer.org).
 
-* Super customizable. Your admin panel will just be for your site no other cutter. 
+* Super customizable. Your admin panel will just be for your site with no other cutter. 
 
 * Very easy to develop locally and then push to production. Since so much of a traditional CMS is database driven working locally and then pushing to production is often a challenge. 
 
