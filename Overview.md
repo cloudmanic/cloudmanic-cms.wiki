@@ -14,6 +14,6 @@ Best to describe the problem CloudCms is trying to solve with an example. At [Cl
 
 * Very easy to develop locally and then push to production. Since so much of a traditional CMS is database driven working locally and then pushing to production is often a challenge. 
 
-* Out of the box support for file storage on CDN’s such as Amazon S3 or Rackspace cloud file. Most content management systems do not do this and it makes scaling a challenge. 
+* Out of the box support for file storage on CDNs such as Amazon S3 or Rackspace. Most content management systems do not do this and it makes scaling a challenge. 
 
 * No crazy database structures. Since you will likely be making queries against your database outside of the CMS you want to manage the schema not the CMS. 
