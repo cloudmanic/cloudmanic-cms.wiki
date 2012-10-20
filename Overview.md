@@ -8,7 +8,7 @@ Best to describe the problem CloudCms is trying to solve with an example. At [Cl
 
 ### CloudCms has been made with the following goals in mind.
 
-* A add on to your custom PHP web application. You install CloudCms via composer.
+* A add on to your custom PHP web application. You install CloudCms via [composer](http://getcomposer.org).
 
 * Super customizable. Your admin panel will just be for your site no other cutter. 
 
