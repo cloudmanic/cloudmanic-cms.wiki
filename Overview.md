@@ -2,13 +2,13 @@ If you look at most content management systems on the market today they all solv
 
 If you are a senior developer the chances are pretty high you hate building websites on top of content management systems. Why do you have to point and click 100 times just to add some text to the site? Really.......we all just want to open our favorite text editor and update the text and get back to tweeting, right??
 
-CloudCms is a content management system built by developers for developers. Never again will be forced to build on top of some crazy developer unfriendly platform. 
+Cloudmanic CMS is a content management system built by developers for developers. Never again will be forced to build on top of some crazy developer unfriendly platform. 
 
-Best to describe the problem CloudCms is trying to solve with an example. At [Cloudmanic Labs](http://cloudmanic.com?utm_source=cloudcms-wiki&utm_campaign=cloudmanic.com&utm_medium=github) we have a number of marketing websites. Our core marketing site is [http://cloudmanic.com](http://cloudmanic.com?utm_source=cloudcms-wiki&utm_campaign=cloudmanic.com&utm_medium=github). We custom build our marketing sites. There is no need for the bloat of a content management system when 90% of the content is managed by developers or employees that know how to edit an html file and commit to git. However, there is 10% of the site that a CMS can be really useful for. Our blog, our support documents, and a few other things are really dynamic in nature. Content that changes regularly or is managed by non-developer types really needs a CMS.  We need a control panel to support our dynamic content, however, we do not want some clunky framework. Enter CloudCms.
+Best to describe the problem Cloudmanic CMS is trying to solve with an example. At [Cloudmanic Labs](http://cloudmanic.com?utm_source=Cloudmanic CMS-wiki&utm_campaign=cloudmanic.com&utm_medium=github) we have a number of marketing websites. Our core marketing site is [http://cloudmanic.com](http://cloudmanic.com?utm_source=Cloudmanic CMS-wiki&utm_campaign=cloudmanic.com&utm_medium=github). We custom build our marketing sites. There is no need for the bloat of a content management system when 90% of the content is managed by developers or employees that know how to edit an html file and commit to git. However, there is 10% of the site that a CMS can be really useful for. Our blog, our support documents, and a few other things are really dynamic in nature. Content that changes regularly or is managed by non-developer types really needs a CMS.  We need a control panel to support our dynamic content, however, we do not want some clunky framework. Enter Cloudmanic CMS.
 
-### CloudCms has been made with the following goals in mind.
+### Cloudmanic CMS has been made with the following goals in mind.
 
-* An add-on to your custom PHP web application. You install CloudCms via [composer](http://getcomposer.org).
+* An add-on to your custom PHP web application. You install Cloudmanic CMS via [composer](http://getcomposer.org).
 
 * Super customizable. Your admin panel will just be for your site with no other cutter. 
 
@@ -17,3 +17,13 @@ Best to describe the problem CloudCms is trying to solve with an example. At [Cl
 * Out of the box support for file storage on CDNs such as Amazon S3 or Rackspace. Most content management systems do not do this and it makes scaling a challenge. 
 
 * No crazy database structures. Since you will likely be making queries against your database outside of the CMS you want to manage the schema not the CMS. 
+
+### Looking for a complete CMS?
+
+Cloudmanic CMS will not be the best tool for all needs. If you are looking for a complete CMS solution we recommend these tools.
+
+* [ExpressionEngine](http://expressionengine.com)
+
+* [PyroCMS](https://www.pyrocms.com)
+
+* [WordPress](https://www.wordpress.org)
