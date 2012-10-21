@@ -45,6 +45,10 @@ composer.phar install
 
 5) Create an index.php file and place it in the Cloudmanic CMS document root. Then add the following lines to the index.php
 
+```sh
+/var/www/example.com/public/cp/index.php
+```
+
 ```php
 <?php
 require '../vendor/autoload.php';
