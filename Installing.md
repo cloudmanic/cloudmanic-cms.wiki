@@ -74,3 +74,5 @@ ln ../vendor/cloudmanic/cloudmanic-cms/assets assets
 Make sure you adjust the path in my example above to reflect the location of your vendor directory. 
 
 7) You need to configure the CMS to have access to the database. You can do that via a [framework](https://github.com/cloudmanic/cloudmanic-cms/wiki/Frameworks) or by creating a [config file](https://github.com/cloudmanic/cloudmanic-cms/wiki/Configs).
+
+8) We create a user so you can login right away. The email address is *delete@me.com* and the password is *foobar*. We highly recommend deleting this account right away, and creating your own.
