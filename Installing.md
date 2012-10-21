@@ -9,11 +9,13 @@ Cloudmanic CMS is designed to be installed along side your custom web applicatio
 
 ### Steps To Install
 
-1. Using a text editor open / create 
+1) Using a text editor open / create 
 
-```/var/www/example.com/public/composer.json``` 
+```sh
+/var/www/example.com/public/composer.json
+``` 
 
-2. In composer.json add the following json code
+2) In composer.json add the following json code
 
 ```json
 {	
@@ -32,20 +34,20 @@ Cloudmanic CMS is designed to be installed along side your custom web applicatio
 }
 ```
 
-3. Create a directory to act as the document root for Cloudmanic CMS.
+3) Create a directory to act as the document root for Cloudmanic CMS.
 
 ```sh
 mkdir /var/www/example.com/public/cp
 ```
 
-4. Install or Update your composer install. This will download and install Cloudmanic CMS.
+4) Install or Update your composer install. This will download and install Cloudmanic CMS.
 
 ```sh
 cd /var/www/example.com/public
 composer.phar install
 ```
 
-5. Create an index.php file and place it in the Cloudmanic CMS document root. Then add the following lines to the index.php
+5) Create an index.php file and place it in the Cloudmanic CMS document root. Then add the following lines to the index.php
 
 ```php
 <?php
