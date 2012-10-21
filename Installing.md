@@ -69,7 +69,7 @@ cd /var/www/example.com/public
 > ln ../vendor/cloudmanic/cloudmanic-cms/assets assets
 
 ```php 
-asdfasdf
+ln ../vendor/cloudmanic/cloudmanic-cms/assets assets
 ```
 
 Make sure you adjust the path in my example above to reflect the location of your vendor directory. 
