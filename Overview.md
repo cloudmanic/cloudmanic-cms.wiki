@@ -22,9 +22,9 @@ Best to describe the problem Cloudmanic CMS is trying to solve with an example. 
 
 Our reasons for the stupid name.....
 
-* Guess who Cloudmanic CMS is developed by? You guessed it, [Cloudmanic Labs](http://cloudmanic.com?utm_source=Cloudmanic CMS-wiki&utm_campaign=cloudmanic.com&utm_medium=github). We are a for profit business. While we do not intend to make money from Cloudmanic CMS (at least not in the sort term) we are using our company resources to build it. We do hope earn some return by bring some attention to our company and paid products via this open source project. So chalk the name up to branding. 
+* Guess who Cloudmanic CMS is developed by? You guessed it, [Cloudmanic Labs](http://cloudmanic.com?utm_source=Cloudmanic CMS-wiki&utm_campaign=cloudmanic.com&utm_medium=github). We are a for profit business. While we do not intend to make money from Cloudmanic CMS (at least not in the sort term) we are using our company resources to build it. We do hope to earn some return by bring some attention to our company and paid products via this open source project. So chalk the name up to branding. 
 
-* The last thing we want for a free product is some sort of trademark issue. Buy using our company name we think we can safely avoid future trademark issues.
+* The last thing we want for a free product is some sort of trademark issue. By using our company name we think we can safely avoid future trademark issues.
 
 * Lastly, we just have not thought of a better name. If a better name ever came to us we would consider changing the name.  
 
