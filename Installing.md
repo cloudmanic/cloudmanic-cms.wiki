@@ -17,7 +17,7 @@ Cloudmanic CMS is designed to be installed along side your custom web applicatio
 
 3. In composer.json add the following json code
 
-```json
+```
 {	
 	"repositories": [
 		{
