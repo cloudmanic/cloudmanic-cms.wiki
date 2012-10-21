@@ -9,8 +9,7 @@ Cloudmanic CMS is designed to be installed along side your custom web applicatio
 
 ### Steps To Install
 
-1) Using a text editor open / create 
-
+1) Using a text editor open / create
 ```sh
 /var/www/example.com/public/composer.json
 ``` 
