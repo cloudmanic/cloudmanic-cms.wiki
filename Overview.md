@@ -6,6 +6,8 @@ Cloudmanic CMS is a content management system built by developers for developers
 
 Best to describe the problem Cloudmanic CMS is trying to solve with an example. At [Cloudmanic Labs](http://cloudmanic.com?utm_source=Cloudmanic CMS-wiki&utm_campaign=cloudmanic.com&utm_medium=github) we have a number of marketing websites. Our core marketing site is [http://cloudmanic.com](http://cloudmanic.com?utm_source=Cloudmanic CMS-wiki&utm_campaign=cloudmanic.com&utm_medium=github). We custom build our marketing sites. There is no need for the bloat of a content management system when 90% of the content is managed by developers or employees that know how to edit an html file and commit to git. However, there is 10% of the site that a CMS can be really useful for. Our blog, our support documents, and a few other things are really dynamic in nature. Content that changes regularly or is managed by non-developer types really needs a CMS.  We need a control panel to support our dynamic content, however, we do not want some clunky framework. Enter Cloudmanic CMS.
 
+Cloudmanic CMS is a product we built to "scratch your own itch". After using almost ever content management system on the market we simply were not happy. We plan to continue to evolve Cloudmanic CMS over time because we use it every day at Cloudmanic Labs.
+
 ### Cloudmanic CMS has been made with the following goals in mind.
 
 * An add-on to your custom PHP web application. You install Cloudmanic CMS via [composer](http://getcomposer.org).
@@ -17,6 +19,12 @@ Best to describe the problem Cloudmanic CMS is trying to solve with an example. 
 * Out of the box support for file storage on CDNs such as Amazon S3 or Rackspace. Most content management systems do not do this and it makes scaling a challenge. 
 
 * No crazy database structures. Since you will likely be making queries against your database outside of the CMS you want to manage the schema not the CMS. 
+
+### Requirements
+
+* PHP 5.3+
+* Mysql 5.5+
+* Composer
 
 ### Why the stupid name for the product?
 
