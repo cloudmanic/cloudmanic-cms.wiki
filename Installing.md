@@ -62,7 +62,9 @@ Make sure you adjust the path in the index.php to reference the vendor directory
 
 6) Create a symlink to the assets directory. This will serve up our css / javascript / images for the CMS.
 
-```cd /var/www/example.com/public/cp ``` 
+```sh
+cd /var/www/example.com/public/cp 
+``` 
 
 ```ln -s ../vendor/cloudmanic/cloudmanic-cms/assets assets```
 
