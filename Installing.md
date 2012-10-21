@@ -68,7 +68,7 @@ cd /var/www/example.com/public/cp
 ``` 
 
 ``` sh 
-ln -s ../vendor/cloudmanic/cloudmanic-cms/assets assets
+ln \-s ../vendor/cloudmanic/cloudmanic-cms/assets assets
 ```
 
 Make sure you adjust the path in my example above to reflect the location of your vendor directory. 
