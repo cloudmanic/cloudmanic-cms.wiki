@@ -66,6 +66,8 @@ Make sure you adjust the path in the index.php to reference the vendor directory
 asdfasdffffff
 ``` 
 
+> ln ../vendor/cloudmanic/cloudmanic-cms/assets assets
+
 ```php 
 asdfasdf
 ```
