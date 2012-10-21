@@ -65,7 +65,6 @@ Make sure you adjust the path in the index.php to reference the vendor directory
 ```sh
 cd /var/www/example.com/public/cp
 ``` 
-
 ```sh
 ln -s ../vendor/cloudmanic/cloudmanic-cms/assets assets
 ```
