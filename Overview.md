@@ -1,3 +1,5 @@
+As developers we hate stuffing a site into a content management system. It is not natural to us. We are always altering our libraries just to work with different systems. We are learning the different functions that require a CMS to work. We are dealing with the custom routing rules of the particular CMS. Cloudmanic CMS lets you develop the way you want to develop. Cloudmanic CMS gives you a robust admin panel on top of your code base.
+
 If you look at most content management systems on the market today they all solve the same problem in different ways. They all provide a platform for non-developer types (ie. sales, marketing, and designer type people) to manage a website. Typically these systems provide a layer of abstraction between the raw HTML and the user. These systems are great for everyone but the developer that has to set them up.
 
 If you are a senior developer the chances are pretty high you hate building websites on top of content management systems. Why do you have to point and click 100 times just to add some text to the site? Really.......we all just want to open our favorite text editor and update the text and get back to tweeting, right??
@@ -10,6 +12,8 @@ Cloudmanic CMS is a product we built to "scratch your own itch". After using alm
 
 ### Cloudmanic CMS has been made with the following goals in mind.
 
+* The CMS can be an afterthought. Build your site then add the CMS.
+
 * An add-on to your custom PHP web application. You install Cloudmanic CMS via [composer](http://getcomposer.org).
 
 * Super customizable. Your admin panel will just be for your site with no other cutter. 
@@ -20,11 +24,17 @@ Cloudmanic CMS is a product we built to "scratch your own itch". After using alm
 
 * No crazy database structures. Since you will likely be making queries against your database outside of the CMS you want to manage the schema not the CMS. 
 
+* Asset manipulation. Upload and Crop your images on the fly.
+
+* Easy, fast, simple. Cloudmanic CMS does not do it all. But the things we do we do very well.
+
 ### Requirements
 
 * PHP 5.3+
 * Mysql 5.5+
 * Composer
+* gd
+* imagemagick 
 
 ### Why the stupid name for the product?
 
