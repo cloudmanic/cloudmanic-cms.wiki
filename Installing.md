@@ -66,7 +66,6 @@ Make sure you adjust the path in the index.php to reference the vendor directory
 cd /var/www/example.com/public 
 ```
 
-> ln ../vendor/cloudmanic/cloudmanic-cms/assets assets
 
 ```php 
 ln ../vendor/cloudmanic/cloudmanic-cms/assets assets
