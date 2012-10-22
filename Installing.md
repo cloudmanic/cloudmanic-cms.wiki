@@ -18,7 +18,7 @@ Cloudmanic CMS is designed to be installed along side your custom web applicatio
 	"repositories": [
 		{
 			"type": "vcs",
-			"url": "git@github.com:cloudmanic/cloudmanic-cms.git"
+			"url": "https://github.com/cloudmanic/cloudmanic-cms.git"
 		}
 	],
     
