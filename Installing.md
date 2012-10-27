@@ -75,4 +75,34 @@ Make sure you adjust the path in my example above to reflect the location of you
 
 7) You need to configure the CMS to have access to the database. You can do that via a [framework](https://github.com/cloudmanic/cloudmanic-cms/wiki/Frameworks) or by creating a [config file](https://github.com/cloudmanic/cloudmanic-cms/wiki/Configs).
 
-8) We create a user so you can login right away. The email address is *delete@me.com* and the password is *foobar*. We highly recommend deleting this account right away, and creating your own.
+8) Cloudmanic CMS assumes you are using mod mod_rewrite. Create the following file:  ```/var/www/example.com/public/cp/.htaccess``` 
+
+Then add the following to that file.
+
+```xml
+# Apache configuration file
+# http://httpd.apache.org/docs/2.2/mod/quickreference.html
+
+# Note: ".htaccess" files are an overhead for each request. This logic should
+# be placed in your Apache config whenever possible.
+# http://httpd.apache.org/docs/2.2/howto/htaccess.html
+
+# Turning on the rewrite engine is necessary for the following rules and
+# features. "+FollowSymLinks" must be enabled for this to work symbolically.
+
+<IfModule mod_rewrite.c>
+	Options +FollowSymLinks
+	RewriteEngine On
+</IfModule>
+
+# For all files not found in the file system, reroute the request to the
+# "index.php" front controller, keeping the query string intact
+
+<IfModule mod_rewrite.c>
+	RewriteCond %{REQUEST_FILENAME} !-f
+	RewriteCond %{REQUEST_FILENAME} !-d
+	RewriteRule ^(.*)$ index.php/$1 [L]
+</IfModule>
+```
+
+9) We create a user so you can login right away. The email address is *delete@me.com* and the password is *foobar*. We highly recommend deleting this account right away, and creating your own.
