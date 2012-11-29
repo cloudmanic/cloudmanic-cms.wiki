@@ -1,1 +1,0 @@
-![dope!](https://www.bankofamerica.com/content/images/ContextualSiteGraphics/Marketing/Heroes/en_US/me_hm_6.95+500_aro655q4_s.jpg)
