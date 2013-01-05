@@ -25,6 +25,8 @@ In the example each row is a block and a follow. For example "test-1" is the blo
 Typically we call this function just before the bootstrap function in our index.php Your index.php might look something like this.
 
 ```
+<?php
+
 CMS::framework('laravel3', '../../application');
 CMS::config_file('cms.php');
 CMS::load_default_blocks('./blocks.php');
