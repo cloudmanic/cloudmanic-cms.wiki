@@ -27,6 +27,8 @@ Typically we call this function just before the bootstrap function in our index.
 ```
 <?php
 
+require '../../vendor/autoload.php';
+
 CMS::framework('laravel3', '../../application');
 CMS::config_file('cms.php');
 CMS::load_default_blocks('./blocks.php');
