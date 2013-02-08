@@ -38,3 +38,33 @@ So this will set an external config file called cms.php. It will also connect wi
 
 Please note you do not need to include a framework. You can just include the config file. Just need to include one or the other (or both).
 
+# Migrating Configs - Loading Exported Configs
+
+Sometimes we want to export the configurations we set within the CMS (ie. Navigation, Buckets, Relationships, and more). Within in the CMS if you navigate to `http://path-to-your-cp.com/admin/export/configs` you will get a dump of the configurations. 
+
+If you look closely at the dump you will see a variable called "hash". This is a md5 hash of the database state, (md5 hash of the entire configurations DB as a JSON file). When we import a configuration set we check the CMS_State table. If the hash in that table (name: import-hash) does not match we import the configuration. If it does we simply do nothing. 
+
+Please note that if you have any setting that have not been exported they will be overwritten. 
+
+To make the CMS check the exported config on every page load we do the following. 
+
+1. Create a file and dump the exported data into it like so.
+
+```php
+<?php
+
+return 'PUT JSON EXPORTED CONFIG DATA HERE';
+```
+
+2. Then in your index.php for the CMS add call the `CMS::load_configuration_from_export('path to file')` command. For example your config file might looks something like this.
+
+```php
+<?php
+require '../../vendor/autoload.php';
+
+CMS::framework('laravel3', '../../application');
+CMS::config_file('cms.php');
+CMS::load_default_blocks('./blocks.php');
+CMS::load_configuration_from_export('./config.php');
+require CMS::boostrap('../../vendor');
+```
