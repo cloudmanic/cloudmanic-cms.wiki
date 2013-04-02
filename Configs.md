@@ -12,6 +12,7 @@ return array(
 	// Core CMS Configs.
 	'site_name' => 'My CMS',
 	'assets_base' => CMS::base_url() . 'assets',
+        'public_base' => (CMS::get_env() == 'local') ? 'http://localhost/' : 'http://example.org/',
 	'cp_base' => '',
 	'cp_base_seg' => 1, 
 	'cp_force_ssl' => FALSE,
