@@ -26,6 +26,10 @@ return array(
 	'app-footer-body' => '',
 	'app-header-files' => [],
 	'app-footer-files' => [],	
+	'status-options' => [
+		'Active' => 'Active', 
+		'Disabled' => 'Disabled'
+	],	
 
 	// Uploading media.
 	'cp_media_driver' => 'local-files', // local-files / amazon-web-services-s3 / rackspace-cloud-files,
