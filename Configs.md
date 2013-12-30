@@ -22,6 +22,10 @@ return array(
 	'cp_thumb_width' => '300',
 	'cp_thumb_height' => '300',
 	'cp_clear_ci_page_cache' => TRUE,
+	'app-header-head' => '',
+	'app-footer-body' => '',
+	'app-header-files' => [],
+	'app-footer-files' => [],	
 
 	// Uploading media.
 	'cp_media_driver' => 'local-files', // local-files / amazon-web-services-s3 / rackspace-cloud-files,
