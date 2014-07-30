@@ -25,7 +25,8 @@ return array(
 	'app-header-head' => '',
 	'app-footer-body' => '',
 	'app-header-files' => [],
-	'app-footer-files' => [],	
+	'app-footer-files' => [],
+	'status-default' => 'Active',
 	'status-options' => [
 		'Active' => 'Active', 
 		'Disabled' => 'Disabled'
