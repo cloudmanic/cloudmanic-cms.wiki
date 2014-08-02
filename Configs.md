@@ -26,6 +26,7 @@ return array(
 	'app-footer-body' => '',
 	'app-header-files' => [],
 	'app-footer-files' => [],
+        'edit-continue-button' => 'Save_And_Continue_Editing', // Save_And_Continue or Save_And_Continue_Editing or leave blank
 	'status-default' => 'Active',
 	'status-options' => [
 		'Active' => 'Active', 
